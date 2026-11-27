@@ -1,0 +1,17 @@
+{
+  "name": "GUprep",
+  "short_name": "GUprep",
+  "description": "Aplikasi web GUprep berbasis PWA",
+  "start_url": "/pwa-GUprep/",
+  "scope": "/pwa-GUprep/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd",
+  "icons": [
+    {
+      "src": "/pwa-GUprep/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
